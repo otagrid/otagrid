@@ -2,15 +2,8 @@
   <img src="./assets/kapak.svg" width="100%" alt="A pixel night scene: a bearded sage in a kilim vest holds a glass of tea and says Esenlikler, a Turkish greeting, while a train passes behind him. / Piksel gece manzarası: Kilim yelekli bilge, elinde çayla Esenlikler diyor, arkadan bir tren geçiyor.">
 </p>
 
-<p align="center">
-  I work in special education. I build projects with AI, make my own tools and test models on real work.<br>
-  
-</p>
-
-<p align="center">
-  <sub>Özel eğitim alanında çalışıyorum. Yapay zekâyla projeler geliştiriyor, kendi araçlarımı kuruyor ve modelleri gerçek işlerde test ediyorum.<br>
-    
-</p>
+I work in special education. I build projects with AI, make my own tools and test models on real work.<br>
+<sub>Özel eğitim alanında çalışıyorum. Yapay zekâyla projeler geliştiriyor, kendi araçlarımı kuruyor ve modelleri gerçek işlerde test ediyorum.</sub>
 
 <p align="center">
   <a href="https://getperon.app"><img src="./assets/kare-peron.svg" width="49%" alt="Peron: a reading list kept as train tickets / tren bileti gibi tutulan okuma listesi"></a>
