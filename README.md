@@ -4,12 +4,12 @@
 
 <p align="center">
   I work in special education. I build projects with AI, make my own tools and test models on real work.<br>
-  Some of what I make lives here.
+  
 </p>
 
 <p align="center">
   <sub>Özel eğitim alanında çalışıyorum. Yapay zekâyla projeler geliştiriyor, kendi araçlarımı kuruyor ve modelleri gerçek işlerde test ediyorum.<br>
-  Yaptıklarımın bir kısmı burada.</sub>
+    
 </p>
 
 <p align="center">
