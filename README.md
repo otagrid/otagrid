@@ -20,5 +20,5 @@
 **[Peron](https://getperon.app)** · An iPhone reading list. Every book is a ticket, every series a line.<br>
 <sub>iPhone için okuma listesi. Her kitap bir bilet, her seri bir hat.</sub>
 
-**Ülgen** · My AI-assisted second brain, working from my own notes.<br>
-<sub>Notlarımla çalışan, yapay zekâ destekli ikinci beynim.</sub>
+**Ülgen** · My AI-assisted second brain, working from my own notes. Built on <a href="https://github.com/avenoxai/avenoxbeyin">Avenox Beyin</a> by <a href="https://github.com/avenoxai">Avenox</a>.<br>
+<sub>Notlarımla çalışan, yapay zekâ destekli ikinci beynim. Temelinde Avenox'un Avenox Beyin projesi var.</sub>
